@@ -1,3 +1,7 @@
+# AI Assistance Declaration:
+# ChatGPT was used for R code examples and documentation assistance.
+# Prompts are recorded in AI_Appendix.md.
+# Calculations were executed in R and verified using Google Sheets.
 # Synthetic stock price data
 stock_prices <- c(100, 105, 102, 108, 110, 107, 112, 115, 113, 118)
 
