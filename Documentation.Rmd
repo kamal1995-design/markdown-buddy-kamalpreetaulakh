@@ -1,0 +1,59 @@
+---
+title: "Basic Stock Price Analysis Using R"
+author: "Kamalpreet Aulakh"
+date: "2026-12-18"
+output: html_document
+---
+
+**AI Assistance Declaration:** I used ChatGPT for documentation, R code examples and Markdown formatting. Prompts are recorded in the AI appendix. I verified the calculations by comparing R and Google Sheets results.
+
+# Purpose
+
+The purpose of this project is to understand how basic R functions can be used to analyze stock prices.
+
+## Inputs
+
+I used 10 synthetic stock prices for this analysis. The data is for educational purposes only.
+
+```{r data}
+stock_prices <- c(100, 105, 102, 108, 110, 107, 112, 115, 113, 118)
+print(stock_prices)
+```
+
+## Statistical Analysis
+
+I used three basic R functions to find the average, minimum and maximum stock prices.
+
+```{r statistics}
+mean(stock_prices)
+min(stock_prices)
+max(stock_prices)
+```
+
+## Data Visualization
+
+I created a simple line chart to understand how stock prices changed over time.
+
+```{r visualization}
+plot(stock_prices, type = "l",
+     main = "Stock Price Trend",
+     xlab = "Day",
+     ylab = "Stock Price",
+     col = "blue")
+```
+
+## Outputs
+
+- Average stock price: 109
+- Minimum stock price: 100
+- Maximum stock price: 118
+
+The line chart shows an overall increase in stock prices with some small changes between days.
+
+## Verification
+
+I calculated the average, minimum and maximum prices in Google Sheets and compared them with my R results. All three values matched.
+
+## Conclusion
+
+This project helped me understand how to use basic R functions to analyze and visualize numerical data. I also learned how to organize my work using R Markdown.
