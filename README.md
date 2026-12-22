@@ -1,6 +1,6 @@
 # Basic Stock Price Analysis Using R
 
-**AI Assistance Declaration:** I used ChatGPT for documentation structure, drafting and Markdown formatting. Prompts are recorded in the AI appendix. Final verification and calculations will be completed manually.
+**AI Assistance Declaration:** I used ChatGPT to explore Markdown concepts, prepare project documentation and review R code examples. I verified my work using GitHub Preview, Posit Cloud, Google Sheets and a manual spot-check. The relevant prompts are recorded in AI_Appendix.md. I executed the final calculations myself and am responsible for the accuracy of my work.
 
 ## Overview
 
